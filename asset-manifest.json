@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/keerthi-portfolio/static/css/main.cf2f420c.css",
+    "main.js": "/keerthi-portfolio/static/js/main.c8aae0ec.js",
+    "static/js/453.f75686c7.chunk.js": "/keerthi-portfolio/static/js/453.f75686c7.chunk.js",
+    "static/media/keerthi.jpg": "/keerthi-portfolio/static/media/keerthi.1f908f6ece2ffc4dca13.jpg",
+    "index.html": "/keerthi-portfolio/index.html",
+    "main.cf2f420c.css.map": "/keerthi-portfolio/static/css/main.cf2f420c.css.map",
+    "main.c8aae0ec.js.map": "/keerthi-portfolio/static/js/main.c8aae0ec.js.map",
+    "453.f75686c7.chunk.js.map": "/keerthi-portfolio/static/js/453.f75686c7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cf2f420c.css",
+    "static/js/main.c8aae0ec.js"
+  ]
+}
